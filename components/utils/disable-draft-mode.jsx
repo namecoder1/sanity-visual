@@ -22,11 +22,11 @@ export function DisableDraftMode() {
     });
 
   return (
-    <div className="fixed bottom-4 right-4 z-50">
+    <div className="fixed bottom-4 left-4 z-50">
       {pending ? (
         "Disabling draft mode..."
       ) : (
-        <button className="bg-white p-2 text-black rounded" type="button" onClick={disable}>
+        <button className="bg-white/90 backdrop-blur-sm p-2 text-black text-sm rounded" type="button" onClick={disable}>
           Disable draft mode
         </button>
       )}
